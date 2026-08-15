@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/similaridade_mx-mcp",
+  "title": "Similaridade de Identidade (México)",
+  "description": "Compares the provided data of a person in Mexico (CURP, name, birth, address) and returns the simila",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/similaridade_mx-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_similaridade_mx"
+    }
+  ]
+}
